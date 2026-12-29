@@ -1,0 +1,13 @@
+bins/
+build/
+run-*/
+venv/
+.venv/
+__pycache__/
+*.bin
+*.pem
+*.key
+*.env
+*.jsonl
+*.pkl
+.DS_Store
